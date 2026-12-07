@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Prometheus TOS 7 Docker application.
+# File name MUST be: prometheus.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus 是一款开源监控系统与时序数据库。它从配置的目标采集指标，在本地存储，并提供网页界面用于查询、绘图和告警。基于 Prometheus 官方 Docker 镜像（Apache-2.0 许可证）打包。自带配置仅监控本 Prometheus 实例；如需添加更多采集目标，请编辑容器内的配置文件。指标保存在 TOS 数据文件夹中，重启后仍保留（默认保留 15 天）。默认不设身份验证，请勿在未加身份验证的情况下将网页界面暴露到本地网络之外。"
+
+[zh-hk]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus 是一款開源監控系統與時序數據庫。它從配置的目標採集指標，在本地儲存，並提供網頁界面用於查詢、繪圖和告警。基於 Prometheus 官方 Docker 映像（Apache-2.0 授權）打包。自帶配置僅監控本 Prometheus 實例；如需添加更多採集目標，請編輯容器內的配置文件。指標保存在 TOS 數據文件夾中，重新啟動後仍保留（預設保留 15 天）。預設不設身份驗證，請勿在未加身份驗證的情況下將網頁界面暴露到本地網絡之外。"
+
+[en-us]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus is an open-source monitoring system and time series database. It collects metrics from configured targets, stores them locally, and provides a web UI to query, graph and alert on them. Packaged from the official Prometheus Docker image (Apache-2.0 license). The included configuration monitors this Prometheus instance itself; edit the configuration file inside the container to add more scrape targets. Metrics are stored in the TOS data folder and persist across restarts (kept for 15 days by default). No authentication is set up by default, so do not expose the web UI beyond your local network without putting authentication in front of it."
+
+[ko-kr]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus는 오픈 소스 모니터링 시스템이자 시계열 데이터베이스입니다. 구성된 대상에서 메트릭을 수집해 로컬에 저장하고, 조회·그래프·알림을 위한 웹 UI를 제공합니다. 공식 Prometheus Docker 이미지(Apache-2.0 라이선스)를 기반으로 패키징되었습니다. 포함된 설정은 이 Prometheus 인스턴스 자체만 모니터링하므로, 스크랩 대상을 추가하려면 컨테이너 내부의 설정 파일을 편집하세요. 메트릭은 TOS 데이터 폴더에 저장되어 다시 시작해도 유지됩니다(기본 15일 보관). 기본적으로 인증이 설정되어 있지 않으므로, 인증을 앞에 두지 않고 웹 UI를 로컬 네트워크 밖으로 노출하지 마세요."
+
+[ja-jp]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus はオープンソースの監視システム兼時系列データベースです。設定したターゲットからメトリクスを収集してローカルに保存し、クエリ・グラフ・アラートのための Web UI を提供します。公式 Prometheus Docker イメージ（Apache-2.0 ライセンス）を基にパッケージ化しました。同梱の設定はこの Prometheus インスタンス自体のみを監視します。スクレイプ対象を追加するにはコンテナ内の設定ファイルを編集してください。メトリクスは TOS データフォルダに保存され、再起動後も残ります（既定で 15 日間保持）。既定では認証は設定されていないため、認証を前段に置かずに Web UI をローカルネットワークの外に公開しないでください。"
+
+[de-de]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus ist ein Open-Source-Überwachungssystem und eine Zeitreihendatenbank. Es sammelt Metriken von konfigurierten Zielen, speichert sie lokal und bietet eine Web-UI zum Abfragen, Darstellen und Alarmieren. Paketiert aus dem offiziellen Prometheus-Docker-Image (Apache-2.0-Lizenz). Die mitgelieferte Konfiguration überwacht nur diese Prometheus-Instanz selbst; bearbeiten Sie die Konfigurationsdatei im Container, um weitere Scrape-Ziele hinzuzufügen. Metriken werden im TOS-Datenordner gespeichert und überleben Neustarts (standardmäßig 15 Tage aufbewahrt). Standardmäßig ist keine Authentifizierung eingerichtet — stellen Sie die Web-UI nicht ohne vorgeschaltete Authentifizierung über das lokale Netzwerk hinaus bereit."
+
+[fr-fr]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus est un système de surveillance open source et une base de données de séries temporelles. Il collecte des métriques auprès des cibles configurées, les stocke localement et fournit une interface web pour les interroger, les représenter graphiquement et créer des alertes. Package créé à partir de l'image Docker officielle de Prometheus (licence Apache-2.0). La configuration incluse ne surveille que cette instance Prometheus elle-même ; modifiez le fichier de configuration dans le conteneur pour ajouter des cibles de scrape. Les métriques sont stockées dans le dossier de données TOS et survivent aux redémarrages (conservées 15 jours par défaut). Aucune authentification n'est configurée par défaut : n'exposez pas l'interface web au-delà de votre réseau local sans placer une authentification devant elle."
+
+[it-it]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus è un sistema di monitoraggio open source e un database di serie temporali. Raccoglie metriche dai target configurati, le archivia localmente e fornisce un'interfaccia web per interrogarle, rappresentarle in grafici e creare avvisi. Pacchetto basato sull'immagine Docker ufficiale di Prometheus (licenza Apache-2.0). La configurazione inclusa monitora solo questa stessa istanza di Prometheus; per aggiungere altri target di scrape, modificare il file di configurazione all'interno del contenitore. Le metriche sono archiviate nella cartella dati TOS e sopravvivono ai riavvii (conservate per 15 giorni per impostazione predefinita). Nessuna autenticazione è configurata per impostazione predefinita: non esporre l'interfaccia web oltre la rete locale senza un'autenticazione davanti ad essa."
+
+[es-es]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus es un sistema de monitorización de código abierto y una base de datos de series temporales. Recopila métricas de los objetivos configurados, las almacena localmente y ofrece una interfaz web para consultarlas, graficarlas y crear alertas. Empaquetado a partir de la imagen Docker oficial de Prometheus (licencia Apache-2.0). La configuración incluida solo monitoriza esta misma instancia de Prometheus; edite el archivo de configuración dentro del contenedor para añadir más objetivos de scrape. Las métricas se guardan en la carpeta de datos de TOS y sobreviven a los reinicios (se conservan 15 días por defecto). No hay autenticación configurada por defecto, así que no exponga la interfaz web fuera de su red local sin poner autenticación delante."
+
+[hu-hu]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "A Prometheus egy nyílt forráskódú monitorozó rendszer és idősoros adatbázis. Metrikákat gyűjt a beállított célokról, helyben tárolja őket, és webes felületet ad lekérdezéshez, grafikonokhoz és riasztásokhoz. A hivatalos Prometheus Docker-kép (Apache-2.0 licenc) alapján csomagolva. A mellékelt konfiguráció csak magát ezt a Prometheus-példányt figyeli; további scrape-célok hozzáadásához szerkessze a konfigurációs fájlt a tárolón belül. A metrikák a TOS adatmappában tárolódnak, és újraindítás után is megmaradnak (alapértelmezés szerint 15 napig őrződnek meg). Alapértelmezés szerint nincs hitelesítés beállítva, ezért ne tegye ki a webes felületet a helyi hálózaton kívülre anélkül, hogy hitelesítést tenne elé."
+
+[pl-pl]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus to system monitorowania typu open source i baza danych szeregów czasowych. Zbiera metryki ze skonfigurowanych celów, przechowuje je lokalnie i udostępnia interfejs webowy do wysyłania zapytań, tworzenia wykresów i alertów. Spakietowany z oficjalnego obrazu Docker Prometheus (licencja Apache-2.0). Dołączona konfiguracja monitoruje tylko tę instancję Prometheusa; aby dodać kolejne cele scrape, edytuj plik konfiguracyjny wewnątrz kontenera. Metryki są przechowywane w folderze danych TOS i przetrwają ponowne uruchomienia (domyślnie przechowywane przez 15 dni). Domyślnie nie skonfigurowano uwierzytelniania, więc nie udostępniaj interfejsu webowego poza sieć lokalną bez umieszczenia przed nim uwierzytelniania."
+
+[tr-tr]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus, açık kaynaklı bir izleme sistemi ve zaman serisi veritabanıdır. Yapılandırılan hedeflerden metrikleri toplar, yerel olarak saklar ve sorgulama, grafik çizme ve uyarı oluşturma için bir web arayüzü sunar. Resmî Prometheus Docker görüntüsünden (Apache-2.0 lisansı) paketlenmiştir. Birlikte gelen yapılandırma yalnızca bu Prometheus örneğinin kendisini izler; daha fazla scrape hedefi eklemek için kapsayıcı içindeki yapılandırma dosyasını düzenleyin. Metrikler TOS veri klasöründe saklanır ve yeniden başlatmalarda kaybolmaz (varsayılan olarak 15 gün tutulur). Varsayılan olarak kimlik doğrulama ayarlı değildir; bu nedenle web arayüzünü önüne kimlik doğrulama koymadan yerel ağınızın dışına açmayın."
+
+[ru-ru]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus — это система мониторинга с открытым исходным кодом и база данных временных рядов. Она собирает метрики с настроенных целей, хранит их локально и предоставляет веб-интерфейс для запросов, графиков и оповещений. Собран из официального Docker-образа Prometheus (лицензия Apache-2.0). Включённая конфигурация отслеживает только сам этот экземпляр Prometheus; чтобы добавить другие цели сбора, отредактируйте файл конфигурации внутри контейнера. Метрики хранятся в папке данных TOS и сохраняются после перезапусков (по умолчанию хранятся 15 дней). По умолчанию аутентификация не настроена, поэтому не открывайте веб-интерфейс за пределы локальной сети, не поставив перед ним аутентификацию."
+
+[pt-pt]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "O Prometheus é um sistema de monitorização de código aberto e uma base de dados de séries temporais. Recolhe métricas dos alvos configurados, armazena-as localmente e fornece uma interface web para as consultar, representar em gráficos e criar alertas. Empacotado a partir da imagem Docker oficial do Prometheus (licença Apache-2.0). A configuração incluída monitoriza apenas esta mesma instância do Prometheus; edite o ficheiro de configuração dentro do contentor para adicionar mais alvos de scrape. As métricas são guardadas na pasta de dados do TOS e sobrevivem a reinícios (conservadas 15 dias por predefinição). Não há autenticação configurada por predefinição, por isso não exponha a interface web para além da sua rede local sem colocar autenticação à frente dela."
+
+[cs-cz]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus je open-source monitorovací systém a databáze časových řad. Shromažďuje metriky z nakonfigurovaných cílů, ukládá je lokálně a poskytuje webové rozhraní pro dotazy, grafy a upozornění. Zabaleno z oficiálního Docker obrazu Prometheus (licence Apache-2.0). Přibalená konfigurace sleduje pouze tuto samotnou instanci Promethea; chcete-li přidat další cíle pro scraping, upravte konfigurační soubor uvnitř kontejneru. Metriky se ukládají do datové složky TOS a přežijí restart (ve výchozím nastavení se uchovávají 15 dní). Ve výchozím nastavení není nastaveno žádné ověřování, proto nevystavujte webové rozhraní mimo místní síť, aniž byste před něj postavili ověřování."
+
+[da-dk]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus er et open source-overvågningssystem og en tidsseriedatabase. Det indsamler målinger fra konfigurerede mål, gemmer dem lokalt og giver en webgrænseflade til forespørgsler, grafer og alarmer. Pakket fra det officielle Prometheus Docker-image (Apache-2.0-licens). Den medfølgende konfiguration overvåger kun selve denne Prometheus-instans; rediger konfigurationsfilen inde i containeren for at tilføje flere scrape-mål. Målinger gemmes i TOS-datamappen og overlever genstarter (opbevares som standard i 15 dage). Der er som standard ikke konfigureret godkendelse, så eksponer ikke webgrænsefladen uden for dit lokale netværk uden at sætte godkendelse foran den."
+
+[nl-nl]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus is een opensource-monitoringsysteem en een tijdreeksdatabase. Het verzamelt metrieken van geconfigureerde doelen, slaat ze lokaal op en biedt een webinterface voor query's, grafieken en waarschuwingen. Verpakt vanuit de officiële Prometheus Docker-image (Apache-2.0-licentie). De meegeleverde configuratie bewaakt alleen deze Prometheus-instantie zelf; bewerk het configuratiebestand in de container om meer scrape-doelen toe te voegen. Metrieken worden opgeslagen in de TOS-datamap en overleven herstarts (standaard 15 dagen bewaard). Er is standaard geen authenticatie ingesteld, dus stel de webinterface niet bloot buiten uw lokale netwerk zonder er authenticatie voor te plaatsen."
+
+[nb-no]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus er et overvåkingssystem med åpen kildekode og en tidsseriedatabase. Det samler inn metrikker fra konfigurerte mål, lagrer dem lokalt og gir et webgrensesnitt for spørringer, grafer og varsler. Pakket fra det offisielle Prometheus Docker-imaget (Apache-2.0-lisens). Den medfølgende konfigurasjonen overvåker bare denne Prometheus-instansen selv; rediger konfigurasjonsfilen inne i containeren for å legge til flere scrape-mål. Metrikker lagres i TOS-datamappen og overlever omstarter (beholdes som standard i 15 dager). Det er som standard ikke satt opp autentisering, så ikke eksponer webgrensesnittet utenfor lokalnettverket uten å sette autentisering foran det."
+
+[sv-se]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus är ett övervakningssystem med öppen källkod och en tidsseriedatabas. Det samlar in mätvärden från konfigurerade mål, lagrar dem lokalt och erbjuder ett webbgränssnitt för frågor, diagram och larm. Paketerat från den officiella Prometheus Docker-avbilden (Apache-2.0-licens). Den medföljande konfigurationen övervakar bara själva denna Prometheus-instans; redigera konfigurationsfilen inuti containern för att lägga till fler scrape-mål. Mätvärden lagras i TOS-datamappen och överlever omstarter (bevaras som standard i 15 dagar). Ingen autentisering är inställd som standard, så exponera inte webbgränssnittet utanför ditt lokala nätverk utan att sätta autentisering framför det."
+
+[el-gr]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Το Prometheus είναι ένα σύστημα παρακολούθησης ανοιχτού κώδικα και μια βάση δεδομένων χρονοσειρών. Συλλέγει μετρικές από διαμορφωμένους στόχους, τις αποθηκεύει τοπικά και παρέχει διεπαφή ιστού για ερωτήματα, γραφήματα και ειδοποιήσεις. Συσκευασμένο από την επίσημη εικόνα Docker του Prometheus (άδεια Apache-2.0). Η παρεχόμενη διαμόρφωση παρακολουθεί μόνο αυτή την ίδια την παρουσία Prometheus· επεξεργαστείτε το αρχείο διαμόρφωσης μέσα στο κοντέινερ για να προσθέσετε περισσότερους στόχους scrape. Οι μετρικές αποθηκεύονται στον φάκελο δεδομένων TOS και επιβιώνουν από επανεκκινήσεις (διατηρούνται για 15 ημέρες από προεπιλογή). Δεν έχει ρυθμιστεί έλεγχος ταυτότητας από προεπιλογή, επομένως μην εκθέτετε τη διεπαφή ιστού έξω από το τοπικό σας δίκτυο χωρίς να βάλετε έλεγχο ταυτότητας μπροστά της."
+
+[ro-ro]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus este un sistem de monitorizare open-source și o bază de date de serii temporale. Colectează metrici de la țintele configurate, le stochează local și oferă o interfață web pentru interogări, grafice și alerte. Împachetat din imaginea Docker oficială Prometheus (licența Apache-2.0). Configurația inclusă monitorizează doar această instanță Prometheus; editați fișierul de configurare din interiorul containerului pentru a adăuga mai multe ținte de scrape. Metricile sunt stocate în folderul de date TOS și supraviețuiesc repornirilor (păstrate implicit 15 zile). Nu este configurată nicio autentificare implicit, așa că nu expuneți interfața web în afara rețelei locale fără a pune autentificare în fața ei."
+
+[th-th]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus เป็นระบบตรวจสอบแบบโอเพนซอร์สและฐานข้อมูลอนุกรมเวลา โดยจะเก็บเมตริกจากเป้าหมายที่กำหนดค่าไว้ จัดเก็บไว้ในเครื่อง และมีเว็บ UI สำหรับค้นหา สร้างกราฟ และแจ้งเตือน บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Prometheus (สัญญาอนุญาต Apache-2.0) การกำหนดค่าที่ให้มาจะตรวจสอบเฉพาะอินสแตนซ์ Prometheus นี้เท่านั้น หากต้องการเพิ่มเป้าหมาย scrape ให้แก้ไขไฟล์กำหนดค่าภายในคอนเทนเนอร์ เมตริกจะจัดเก็บในโฟลเดอร์ข้อมูล TOS และคงอยู่หลังการรีสตาร์ต (เก็บไว้ 15 วันโดยค่าเริ่มต้น) โดยค่าเริ่มต้นไม่มีการตั้งค่าการยืนยันตัวตน ดังนั้นอย่าเปิดเว็บ UI ออกนอกเครือข่ายท้องถิ่นโดยไม่มีการยืนยันตัวตนอยู่ด้านหน้า"
+
+[vi-vn]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus là một hệ thống giám sát mã nguồn mở và cơ sở dữ liệu chuỗi thời gian. Nó thu thập chỉ số từ các mục tiêu đã cấu hình, lưu trữ cục bộ và cung cấp giao diện web để truy vấn, vẽ biểu đồ và cảnh báo. Được đóng gói từ image Docker chính thức của Prometheus (giấy phép Apache-2.0). Cấu hình đi kèm chỉ giám sát chính phiên bản Prometheus này; hãy chỉnh sửa tệp cấu hình bên trong container để thêm các mục tiêu scrape khác. Chỉ số được lưu trong thư mục dữ liệu TOS và tồn tại sau khi khởi động lại (mặc định giữ 15 ngày). Không có xác thực nào được thiết lập theo mặc định, vì vậy đừng để giao diện web ra ngoài mạng cục bộ nếu không đặt xác thực phía trước nó."
+
+[id-id]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus adalah sistem pemantauan sumber terbuka dan basis data deret waktu. Sistem ini mengumpulkan metrik dari target yang dikonfigurasi, menyimpannya secara lokal, dan menyediakan UI web untuk kueri, grafik, dan peringatan. Dikemas dari image Docker resmi Prometheus (lisensi Apache-2.0). Konfigurasi yang disertakan hanya memantau instans Prometheus ini sendiri; edit file konfigurasi di dalam container untuk menambahkan target scrape lainnya. Metrik disimpan di folder data TOS dan bertahan setelah restart (disimpan 15 hari secara default). Tidak ada autentikasi yang diatur secara default, jadi jangan mengekspos UI web di luar jaringan lokal Anda tanpa menempatkan autentikasi di depannya."
+
+[ar-sa]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus is an open-source monitoring system and time series database. It collects metrics from configured targets, stores them locally, and provides a web UI to query, graph and alert on them. Packaged from the official Prometheus Docker image (Apache-2.0 license). The included configuration monitors this Prometheus instance itself; edit the configuration file inside the container to add more scrape targets. Metrics are stored in the TOS data folder and persist across restarts (kept for 15 days by default). No authentication is set up by default, so do not expose the web UI beyond your local network without putting authentication in front of it."
+
+[he-il]
+name = "Prometheus"
+auth = "fe2131-art"
+descript = "Prometheus is an open-source monitoring system and time series database. It collects metrics from configured targets, stores them locally, and provides a web UI to query, graph and alert on them. Packaged from the official Prometheus Docker image (Apache-2.0 license). The included configuration monitors this Prometheus instance itself; edit the configuration file inside the container to add more scrape targets. Metrics are stored in the TOS data folder and persist across restarts (kept for 15 days by default). No authentication is set up by default, so do not expose the web UI beyond your local network without putting authentication in front of it."

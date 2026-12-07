@@ -1,0 +1,62 @@
+version: "3.8"
+
+services:
+  prometheus-fe2131art:
+    image: prom/prometheus:v3.16.0
+    container_name: prometheus-fe2131art
+    restart: unless-stopped
+    volumes:
+      # /prometheus is the image's TSDB data directory (declared
+      # as a VOLUME in the image config). All collected metrics
+      # live here, so mounting the TOS data folder makes them
+      # persist across restarts. The image's default config file
+      # (/etc/prometheus/prometheus.yml, baked into the image) is
+      # NOT under this mount, so it is left untouched.
+      - /Volume1/DockerAppData/prometheus-fe2131art/data:/prometheus
+    # Web UI only (the image exposes 9090/tcp). Prometheus serves
+    # the query/graph UI, the /api/v1 HTTP API and the
+    # /-/healthy / /-/ready endpoints on this one port, so there
+    # is nothing else to publish.
+    ports:
+      - "18105:9090"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # user: "0:0" is DELIBERATE and disclosed. The image runs as
+    # user "nobody" by design (USER nobody in its config) and its
+    # entrypoint is /bin/prometheus itself — there is no setup
+    # step that chowns /prometheus, unlike Healthchecks #21 (the
+    # image chowns /data to its hc user) or Gitea #5 (its
+    # entrypoint prepares /data). A TOS data folder created
+    # root-owned would therefore make the TSDB unwritable and the
+    # container would fail on first boot. Running as root is the
+    # standard upstream way to run Prometheus in Docker and only
+    # affects file ownership inside the mounted data folder.
+    user: "0:0"
+    # No extra flags: the image Cmd already passes
+    # --config.file=/etc/prometheus/prometheus.yml and
+    # --storage.tsdb.path=/prometheus (verified from the registry
+    # config blobs for both arches, see
+    # research/terramaster-apps-26.md). The shipped config scrapes
+    # this Prometheus instance itself. Retention stays at the
+    # upstream default of 15 days.
+    # No authentication is configured: Prometheus ships with no
+    # auth by default and the .lang tells the user not to expose
+    # the web UI beyond the local network without putting
+    # authentication in front of it. No baked-in secret.
+    healthcheck:
+      # The image ships NO healthcheck of its own, so the compose
+      # adds one: /-/healthy answers 200 once the web server is
+      # up (before any scrape or login — there is no login), and
+      # 503 while it is still starting. The image is the busybox
+      # variant, so wget is available (verified live, see
+      # research/terramaster-apps-26.md).
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://localhost:9090/-/healthy || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18105
+    protocol: http

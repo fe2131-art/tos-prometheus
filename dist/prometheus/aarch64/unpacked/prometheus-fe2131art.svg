@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="56" y="56" width="400" height="400" rx="96" fill="#1c1008"/>
+  <!-- Original flame motif (drawn for this package; not the upstream logo) -->
+  <g fill="#e6522c">
+    <path d="M256 108 C286 168 348 196 348 288 C348 348 306 392 256 392 C206 392 164 348 164 288 C164 250 184 224 204 200 C210 232 224 244 238 246 C228 208 236 152 256 108 Z"/>
+  </g>
+  <g fill="#f4b942">
+    <path d="M256 236 C272 264 296 278 296 312 C296 340 278 358 256 358 C234 358 216 340 216 312 C216 288 232 272 242 258 C246 276 252 282 258 282 C254 266 252 250 256 236 Z"/>
+  </g>
+  <!-- Metrics pulse line across the flame base -->
+  <g stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M96 400 H176 L208 352 L248 424 L288 368 L320 400 H416"/>
+  </g>
+</svg>
